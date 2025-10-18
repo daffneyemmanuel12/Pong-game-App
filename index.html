@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pong — Vanilla JS</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Pong</h1>
+      <div class="controls">
+        <span>W / S — Left</span>
+        <span>↑ / ↓ — Right</span>
+        <span>Enter — Toggle AI</span>
+        <span>P — Pause</span>
+        <span>R — Reset</span>
+      </div>
+    </header>
+
+    <main>
+      <canvas id="gameCanvas" width="900" height="600"></canvas>
+      <div class="info">
+        <div id="mode">Mode: 2-Player</div>
+        <div id="score">0 : 0</div>
+      </div>
+    </main>
+
+    <footer>
+      <small>Built with ❤️ — Open to additions</small>
+    </footer>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
